@@ -23,3 +23,5 @@ The crew uses the CC0 [MakeHuman mesh](https://github.com/makehumancommunity/mak
 - [Excavated Soil Wall](https://polyhaven.com/a/excavated_soil_wall), [Monastery Stone Floor](https://polyhaven.com/a/monastery_stone_floor), [Rocky Terrain](https://polyhaven.com/a/rocky_terrain), Amal Kumar.
 - [Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06), Greg Zaal. [Old Sandstone 02](https://polyhaven.com/a/old_sandstone_02), Dimitrios Savva, used for surface variation on the granite.
 
+
+[Download the standalone Blender crown](assets/Brihadiswara-Crown.blend). This study contains the same geometry as the browser viewer, with a studio camera and lights. The full animated production scene is separate.
